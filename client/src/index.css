@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-stone-50 text-stone-900 font-sans antialiased}
+.num{font-variant-numeric:tabular-nums;@apply font-bold}
+button:focus-visible,input:focus-visible,select:focus-visible{@apply outline-2 outline-offset-2 outline-emerald-700}
+@media print{.no-print{display:none!important}.print-area{box-shadow:none!important;border:0!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

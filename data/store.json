@@ -1,0 +1,45 @@
+{
+  "employer": "Rajesh Sharma",
+  "folders": [
+    "Home",
+    "Office"
+  ],
+  "workers": [
+    {
+      "id": "w1",
+      "name": "Sunita Devi",
+      "role": "Cook & Kitchen Help",
+      "folder": "Home",
+      "phone": "9876543210",
+      "baseSalary": 8000,
+      "paidLeavesAllowed": 2,
+      "verified": true,
+      "linkingCode": "4821"
+    },
+    {
+      "id": "w2",
+      "name": "Ramesh Kumar",
+      "role": "Office Helper & Driver",
+      "folder": "Office",
+      "phone": "9876501234",
+      "baseSalary": 14000,
+      "paidLeavesAllowed": 3,
+      "verified": false,
+      "linkingCode": "7394"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "t1",
+      "workerId": "w1",
+      "type": "advance",
+      "amount": 500,
+      "days": 0,
+      "status": "confirmed",
+      "employerAccepted": true,
+      "employeeAccepted": true,
+      "createdAt": "2026-11-05T09:00:00.000Z",
+      "date": "05 Nov"
+    }
+  ]
+}
